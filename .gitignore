@@ -1,0 +1,13 @@
+# Fichiers de compilation
+bin/
+obj/
+*.exe
+*.o
+
+# Fichiers temporaires Code::Blocks
+*.layout
+*.depend
+
+# Fichiers système
+.DS_Store
+Thumbs.db
